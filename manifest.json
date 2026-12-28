@@ -1,0 +1,17 @@
+{
+  "name": "CRT Signal Bot",
+  "short_name": "CRT Signals",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0b1220",
+  "theme_color": "#101827",
+  "description": "CRT market scanner and manual trading signal dashboard",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
